@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14202e" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Foto-Coach">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<title>Foto-Coach iPhone 17 Pro</title>
+</head>
+<body>
+<header class="topbar">
+  <h1 id="page-title">Foto-Coach</h1>
+  <button id="back" class="back" hidden aria-label="Zurück">‹ Zurück</button>
+</header>
+<main id="view" tabindex="-1"></main>
+<nav class="tabbar" aria-label="Hauptnavigation">
+  <a href="#/finder" data-tab="finder"><span>🔎</span>Finder</a>
+  <a href="#/brennweiten" data-tab="brennweiten"><span>🔭</span>Brennweiten</a>
+  <a href="#/setup" data-tab="setup"><span>⚙️</span>Einstellen</a>
+  <a href="#/touren" data-tab="touren"><span>🎒</span>Touren</a>
+  <a href="#/info" data-tab="info"><span>ℹ️</span>Info</a>
+</nav>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
